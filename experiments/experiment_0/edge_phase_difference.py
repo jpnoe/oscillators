@@ -76,7 +76,7 @@ for k in coupling:
                 f"K={k:<4} "
                 f"t={time:5.2f} "
                 f"coherence_error={coherence_error:.8f} "
-                f"velocity_std_error={velocity_error:.8f}"
+                f"velocity_std_error={velocity_error:.8f} "
                 f"phase_error={phase_error:.8f}"
             )
 

@@ -11,13 +11,12 @@ Does local coupling produce measurable coordination and recovery in a sparse gra
 - Strong coupling.
 
 #### Intervention
-- At a fixed time, shift 25% of the nodes by random phase offsets.
+- At a fixed time, shift 25% of the nodes by \(\pi/2\).
 
 #### Measurements
-- Global coherence.
-- Average-frequency variance.
-- Pairwise phase-locking.
-- Time required to recover after perturbation.
+- Global Coherence
+- Velocity Dispersion
+- Edge-phase RMSE
 
 #### Predictions
 - \(K=0\): velocity dispersion should remain essentially constant because phase perturbations cannot affect velocity without coupling.
@@ -32,4 +31,4 @@ Increasing coupling produced distinct coordination regimes. With \(K=0\), oscill
 
 Paired-control comparisons showed that increasing coupling produced stronger immediate corrective velocity responses and faster macroscopic recovery. \(K=1\) and \(K=2\) returned rapidly toward their control trajectories, while \(K=0.25\) recovered slowly. With \(K=0\), phase perturbation caused persistent coherence deviation but no velocity-dispersion deviation, demonstrating that velocity synchronization metrics alone cannot detect phase-configuration disruption. Aggregate recovery metrics may also conceal persistent microscopic differences, motivating an edge-relative phase metric.
 
-Root mean squared error for edge phase difference showed that just because the macroscopic measures showed recovery did not mean the local relationships between oscillators recovered. Notably, with \(K=0.25\), both coherence and velocity dispersion were approaching full recovery following the perturbation, whereas edge phase difference RMSE indicated that the system had not recovered to the state it would be in without the perturbation.Edge phase RMSE distinguished macroscopic recovery from structural recovery. With \(K=0\), the edge-phase error remained constant because no coupling mechanism existed to restore displaced phase relationships. Stronger coupling conditions \(K=1\) and \(K=2\) recovered toward their matched controls, with \(K=2\) recovering faster. In contrast, for \(K=0.25\), global coherence and phase-velocity dispersion approached their control values while edge phase RMSE remained elevated and oscillatory. This demonstrates that agreement in aggregate observables does not necessarily imply recovery of the network’s local relational structure.
+Edge phase RMSE distinguished macroscopic recovery from structural recovery. With \(K=0\), the edge-phase error remained constant because no coupling mechanism existed to restore displaced phase relationships. Stronger coupling conditions \(K=1\) and \(K=2\) recovered toward their matched controls, with \(K=2\) recovering faster. In contrast, for \(K=0.25\), global coherence and phase-velocity dispersion approached their control values while edge phase RMSE remained elevated and oscillatory. This demonstrates that agreement in aggregate observables does not necessarily imply recovery of the network’s local relational structure.
