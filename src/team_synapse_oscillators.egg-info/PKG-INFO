@@ -1,6 +1,0 @@
-Metadata-Version: 2.4
-Name: team-synapse-oscillators
-Version: 0.1.0
-Requires-Python: >=3.11
-Requires-Dist: matplotlib
-Requires-Dist: torch
